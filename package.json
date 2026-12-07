@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "@neilurk12/pi-agent-modes": "^0.4.2",
     "css-select": "^7.0.0",
     "css-tree": "^3.2.1",
     "domutils": "^4.0.2",
